@@ -923,6 +923,96 @@
     color: #ffffff;
 }
 
+.contactSection {
+    width: min(100% - 48px, var(--header-max-width));
+    margin: 0 auto;
+
+    padding-bottom: 60px;
+}
+
+.contactCard {
+    width: 100%;
+
+    padding: 72px 60px;
+
+    text-align: center;
+
+    border: 1px solid var(--glass-border);
+    border-radius: 32px;
+
+    background:
+            linear-gradient(
+                    135deg,
+                    rgba(255, 255, 255, 0.72),
+                    rgba(255, 255, 255, 0.45)
+            );
+
+    box-shadow: var(--glass-shadow);
+
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+}
+
+.contactCard h2 {
+    margin: 14px 0 0;
+
+    color: black;
+
+    font-family:
+            Georgia,
+            "Times New Roman",
+            serif;
+
+    font-size: clamp(36px, 4vw, 54px);
+    font-weight: 400;
+}
+
+.contactCard > p {
+    max-width: 620px;
+
+    margin: 22px auto 0;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.contactDetails {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 10px 30px;
+
+    margin-top: 30px;
+}
+
+.contactDetails a {
+    color: var(--text-secondary);
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    transition: color 180ms ease;
+}
+
+.contactDetails a:hover {
+    color: var(--accent-dark);
+}
+
+.contactActions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 34px;
+}
+
 /* =========================================================
    BOOKING
    ========================================================= */

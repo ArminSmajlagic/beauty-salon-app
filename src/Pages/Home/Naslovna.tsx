@@ -596,39 +596,52 @@ export default function Home() {
                 </section>
             </ScrollReveal>
 
-            <ScrollReveal>
-                <section
-                    className={`${styles.glassSection} ${styles.bookingSection}`}
-                >
-                    <div className={styles.bookingContent}>
-                        <span className={styles.sectionEyebrow}>
+             <ScrollReveal>
+                <section className={styles.contactSection}>
+                    <div className={styles.contactCard}>
+                        <span className={styles.eyebrow}>
                             Vaše vrijeme za sebe
                         </span>
 
-                        <h2>
-                            Rezervirajte svoj tretman koji
-                            zaslužujete
-                        </h2>
+                        <h2>Posjetite nas</h2>
 
                         <p>
-                            Na konsultaciji naš stručnjak pažljivo
-                            analizira vašu kožu i kreira tretman po
-                            mjeri, vodeći vas kroz iskustvo,
-                            stručnost i pažnju posvećenu svakom
-                            detalju.
+                            Rezervirajte konsultaciju i zajedno ćemo
+                            odrediti tretman i njegu koji odgovaraju
+                            potrebama vaše kože.
                         </p>
 
-                        <div className={styles.bookingActions}>
+                        <div className={styles.contactDetails}>
                             <a
-                                className={styles.primaryButton}
+                                href="https://www.google.com/maps/search/?api=1&query=Derventski%20Oslobodilaca%206%2C%2074400%20Derventa%2C%20Bosnia%20and%20Herzegovina"
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                Derventski Oslobodilaca 6
+                                <br />
+                                74400 Derventa
+                            </a>
+
+                            <a href="tel:+38765863593">
+                                +387 (0) 65-863-593
+                            </a>
+
+                            <a href="mailto:selmap83.sp@gmail.com">
+                                selmap83.sp@gmail.com
+                            </a>
+                        </div>
+
+                        <div className={styles.contactActions}>
+                            <a
                                 href="mailto:selmap83.sp@gmail.com"
+                                className={styles.primaryButton}
                             >
                                 Pošaljite e-mail
                             </a>
 
                             <a
-                                className={styles.secondaryButton}
                                 href="viber://chat?number=%2B38765863593"
+                                className={styles.secondaryButton}
                             >
                                 Kontaktirajte putem Vibera
                             </a>

@@ -269,66 +269,7 @@ export default function Biologique() {
                 </ScrollReveal>
             </section>
 
-            <section className={styles.productsSection}>
-                <ScrollReveal distance={35}>
-                    <div className={styles.sectionHeading}>
-                        <span className={styles.eyebrow}>
-                            LINIJA PROIZVODA
-                        </span>
 
-                        <h2>
-                            Od čišćenja do završne njege.
-                        </h2>
-
-                        <p>
-                            Biologique Recherche linija obuhvata različite
-                            kategorije profesionalne njege. U salonu se
-                            proizvodi biraju prema konkretnim potrebama
-                            kože i ulozi koju imaju u tretmanu.
-                        </p>
-                    </div>
-                </ScrollReveal>
-
-                <div className={styles.productsGrid}>
-                    {featuredProducts.map((product, index) => (
-                        <ScrollReveal
-                            key={product.name}
-                            delay={index * 70}
-                            distance={25}
-                        >
-                            <article className={styles.productCard}>
-                                <div className={styles.productImage}>
-                                    <span>
-                                        BIOLOGIQUE
-                                        <br />
-                                        RECHERCHE
-                                    </span>
-                                </div>
-
-                                <div className={styles.productBody}>
-                                    <span className={styles.productCategory}>
-                                        {product.category}
-                                    </span>
-
-                                    <h3>{product.name}</h3>
-
-                                    <p>
-                                        {product.description}
-                                    </p>
-
-                                    <a
-                                        href="#/web-shop"
-                                        className={styles.productLink}
-                                    >
-                                        Pogledaj proizvod
-                                        <ArrowIcon />
-                                    </a>
-                                </div>
-                            </article>
-                        </ScrollReveal>
-                    ))}
-                </div>
-            </section>
 
             <section className={styles.routineSection}>
                 <ScrollReveal distance={35}>
