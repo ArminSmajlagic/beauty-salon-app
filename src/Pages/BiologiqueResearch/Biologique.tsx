@@ -1,4 +1,3 @@
-import { products } from "../../data/data";
 import styles from "./Biologique.module.css";
 import ScrollReveal from "../../Components/common/ScrollReveal.tsx";
 
@@ -28,8 +27,6 @@ function StepNumber({ number }: { number: string }) {
 }
 
 export default function Biologique() {
-    const featuredProducts = products.slice(0, 6);
-
     return (
         <div className={styles.page}>
             <section className={styles.hero}>
